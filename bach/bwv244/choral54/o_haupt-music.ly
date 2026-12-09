@@ -15,10 +15,10 @@ soprano = \relative c'' {
   \once \hide Slur e8([ d)] c4 d e |
   \barNumberCheck #10
   f2 f4\fermata  c |
-  d c  bes8[ a] bes4 |
+  d c  \once \hide Slur bes8([ a)] bes4 |
   a2.\fermata f'4 |
   \break
-   e8[ f] g4 f e |
+  \once \hide Slur e8([ f)] g4 f e |
   d2 e4\fermata  a, |
   \barNumberCheck #15
   bes a g c |
