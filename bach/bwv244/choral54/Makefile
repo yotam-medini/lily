@@ -16,3 +16,7 @@ wenn_ich_einmal.pdf: wenn_ich_einmal.ly ${LY_COMMON}
 
 PDFS = o_haupt.pdf nun_was_du.pdf ich_will_hier.pdf wenn_ich_einmal.pdf
 pdfs: ${PDFS}
+
+4chorals.pdf: ${PDFS}
+	cpdf -o $@ ${PDFS}
+
