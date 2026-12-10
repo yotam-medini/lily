@@ -11,5 +11,8 @@ nun_was_du.pdf: nun_was_du.ly ${LY_COMMON}
 ich_will_hier.pdf: ich_will_hier.ly ${LY_COMMON}
 	lilypond $<
 
-PDFS = o_haupt.pdf nun_was_du.pdf ich_will_hier.pdf
+wenn_ich_einmal.pdf: wenn_ich_einmal.ly ${LY_COMMON}
+	lilypond $<
+
+PDFS = o_haupt.pdf nun_was_du.pdf ich_will_hier.pdf wenn_ich_einmal.pdf
 pdfs: ${PDFS}

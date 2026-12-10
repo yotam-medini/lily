@@ -1,7 +1,7 @@
 \version "2.24.3"
 
 \header {
-  title = "Choral \"O Haupt voll Blut und Wunden\""
+  title = "O Haupt voll Blut und Wunden"
 }
 
 \markup { \vspace #0.7 }
