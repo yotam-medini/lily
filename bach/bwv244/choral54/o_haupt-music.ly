@@ -1,6 +1,12 @@
+global = {
+  \time 4/4
+  \partial 4
+  \key \key_variant \major
+}
+
 hs = \once \hide Slur
 
-soprano = \relative c'' {
+soprano = \transpose f \key_variant \relative c'' {
   \repeat volta 2 {
     a4 |
     d c bes a |
@@ -27,7 +33,7 @@ soprano = \relative c'' {
   a2.\fermata  \bar "|."
 }
 
-alto = \relative c' {
+alto = \transpose f \key_variant \relative c' {
   \repeat volta 2 {
     f4 |
     \hs f8([ g)] a4  \hs d,8([ e)] f4 |
@@ -42,13 +48,13 @@ alto = \relative c' {
   \hs a8([ g)] a4 \hs g8([ fis)] g4 |
   fis2.\fermata  g4 |
   g c c c |
-  c(  b) c\fermata   f,8[ e] |
+  c(  b) c\fermata \hs f,8([ e)] |
   \barNumberCheck #15
-   d8[ e] f4 f e |
+  \hs d8([ e)] f4 f e |
   f2.\fermata \bar "|."
 }
 
-tenor = \relative c' {
+tenor = \transpose f \key_variant \relative c' {
   \repeat volta 2 {
     d4 |
     \hs d8([ e)] f4 g c, |
@@ -65,11 +71,11 @@ tenor = \relative c' {
   \hs c8([ d)] e4 f g |
   a(  g) g\fermata c, |
   \barNumberCheck #15
-  bes c  c8[( bes16  a)]  g8[ c] |
+  bes c  c8[( bes16  a)] \hs g8([ c)] |
   c2.\fermata  \bar "|."
 }
 
-bass = \relative c {
+bass = \transpose f \key_variant \relative c {
   % \voiceTwo
   \repeat volta 2 {
      \hs d'8([ c)] |

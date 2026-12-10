@@ -32,7 +32,7 @@ makeVoiceLyrics = #(define-music-function (voice) (string?)
       \global
       \new Voice = "alto" { \alto }
     }
-    \makeVoiceLyrics "alto"
+    % \makeVoiceLyrics "alto"
 
     \new Staff = "T" \with {
       instrumentName = "T"
@@ -52,10 +52,23 @@ makeVoiceLyrics = #(define-music-function (voice) (string?)
       \global
       \new Voice = "bass" { \bass }
     }
-    \makeVoiceLyrics "bass"
+    % \makeVoiceLyrics "bass"
 
   >>
 
   \layout { }
   \midi { }
+}
+
+\paper {
+  page-count = 1
+  oddFooterMarkup = \markup {
+    \hspace #20
+    "(typeset via " \italic "LilyPond " #(lilypond-version) ")"
+    \hspace #2
+    \small
+    \typewriter yotam.medini@gmail.com
+    \hspace #2
+    #(strftime "%Y-%m-%d %H:%M:%S" (localtime (current-time)))
+  }
 }
