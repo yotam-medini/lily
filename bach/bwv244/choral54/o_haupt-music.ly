@@ -1,7 +1,7 @@
 global = {
   \time 4/4
   \partial 4
-  \key \key_variant \major
+  \key \key_variant \minor
 }
 
 hs = \once \hide Slur

@@ -18,12 +18,12 @@
   \null
 }
 
-key_variant = f
+key_variant = d
 
 \include "o_haupt-music.ly"
 
 words_first =  \lyricmode {
-  Nun, was du, Herr, erduldet,
+  Nun, was du, Herr, er -- dul -- det,
   ist al -- -les mei -- ne Last;
 }
 words_second = \lyricmode {

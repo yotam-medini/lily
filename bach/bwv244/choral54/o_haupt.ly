@@ -18,7 +18,7 @@
   \null
 }
 
-key_variant = f
+key_variant = d
 
 \include "o_haupt-music.ly"
 
